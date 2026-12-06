@@ -1,0 +1,77 @@
+@import "@fontsource-variable/dm-sans/wght.css";
+@import "@fontsource/instrument-serif/latin-400.css";
+
+:root {
+  --bg:#f7f6ed;
+  --surface:#fffdf4;
+  --ink:#193329;
+  --muted:#526658;
+  --rule:#cbd3c5;
+  --soft:#e8eddd;
+  --hover:#eff1e6;
+  --active:#e1ebd5;
+  --button:#254f3b;
+  --button-ink:#fffdf4;
+  --focus:#175e94;
+  --notice:#276345;
+  --error:#942d2a;
+  --forest:#164332;
+  --forest-ink:#fcfaea;
+  --forest-muted:#c2d6c5;
+  --forest-rule:#517a62;
+  --lime:#dfedab;
+  --lime-ink:#253c29;
+  --display:"Instrument Serif",Georgia,serif;
+  --body:"DM Sans Variable","Segoe UI",system-ui,sans-serif;
+  --radius:12px;
+  --sheet-shadow:0 16px 60px #10251c24;
+  background:var(--bg);
+  color:var(--ink);
+  color-scheme:light;
+}
+:is(.fl-shell,.fl-utility,.pl-onboarding) {
+  background:var(--bg);
+  color:var(--ink);
+}
+:root[data-foldlane-theme=dark] {
+  --bg:#172820;
+  --surface:#22382c;
+  --ink:#eff3df;
+  --muted:#b6c6b8;
+  --rule:#4a5e50;
+  --soft:#324a3a;
+  --hover:#2c4536;
+  --active:#375642;
+  --button:#dbeaab;
+  --button-ink:#233925;
+  --focus:#a6d9ff;
+  --notice:#b7e5b9;
+  --error:#ffbcb1;
+  --forest:#214b39;
+  --forest-muted:#d1deca;
+  --forest-rule:#6b9075;
+  --sheet-shadow:0 16px 60px #08140e80;
+  color-scheme:dark;
+}
+@media (prefers-color-scheme:dark) {
+  :root:not([data-foldlane-theme=light]) {
+    --bg:#172820;
+    --surface:#22382c;
+    --ink:#eff3df;
+    --muted:#b6c6b8;
+    --rule:#4a5e50;
+    --soft:#324a3a;
+    --hover:#2c4536;
+    --active:#375642;
+    --button:#dbeaab;
+    --button-ink:#233925;
+    --focus:#a6d9ff;
+    --notice:#b7e5b9;
+    --error:#ffbcb1;
+    --forest:#214b39;
+    --forest-muted:#d1deca;
+    --forest-rule:#6b9075;
+    --sheet-shadow:0 16px 60px #08140e80;
+    color-scheme:dark;
+  }
+}

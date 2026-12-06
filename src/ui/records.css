@@ -1,0 +1,418 @@
+.fl-activity-history {
+  max-width: 68rem;
+}
+
+.fl-record-filters {
+  min-width: 0;
+  padding-block: 0 1rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.fl-record-sr-only, .fl-record-search label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.fl-record-toolbar {
+  display: flex;
+  align-items: stretch;
+  gap: .48rem;
+}
+
+.fl-shell .fl-record-toolbar .fl-filter-toggle { display: none; }
+
+.fl-filter-count {
+  min-width: 1.25rem;
+  padding-inline: .25rem;
+  border-radius: .35rem;
+  background: var(--soft);
+  font-size: .75rem;
+}
+
+.fl-record-search {
+  position: relative;
+  min-width: 0;
+  flex: 1;
+}
+
+.fl-record-search > svg {
+  position: absolute;
+  left: .82rem;
+  bottom: .85rem;
+  color: var(--muted);
+  pointer-events: none;
+}
+
+.fl-record-search .fl-field {
+  margin: 0;
+}
+
+.fl-record-search .fl-field input {
+  min-height: 3rem;
+  padding-left: 2.65rem;
+  border-color: var(--rule);
+  background: var(--surface);
+}
+
+.fl-filter-fields {
+  display: grid;
+  /* Allow fewer columns when a native select needs room for its text and arrow. */
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, max(15rem, (100% - 2.4rem) / 4)), 1fr));
+  gap: .6rem .8rem;
+  align-items: start;
+  min-width: 0;
+  margin: .72rem 0 0;
+  padding: 0;
+  border: 0;
+}
+
+.fl-filter-fields .fl-field {
+  min-width: 0;
+  margin: 0;
+}
+
+.fl-filter-fields .fl-field input,
+.fl-filter-fields .fl-field select {
+  min-width: 0;
+  width: 100%;
+  min-height: 44px;
+  border-color: var(--rule);
+}
+
+.fl-activity-results {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 3.25rem;
+  gap: 1rem;
+  color: var(--muted);
+  font-size: .875rem;
+}
+
+.fl-activity-results .fl-action {
+  padding-inline: .7rem;
+  border-color: transparent;
+  background: transparent;
+}
+
+.fl-date-group + .fl-date-group {
+  margin-top: 1.25rem;
+}
+
+.fl-shell .fl-date-group > h2 {
+  margin: 0;
+  padding: .55rem .65rem;
+  background: var(--soft);
+  color: var(--muted);
+  border-radius: .28rem .28rem 0 0;
+  font-size: .81rem;
+  font-weight: 670;
+  letter-spacing: 0;
+}
+
+.fl-activity-history .fl-list-row {
+  min-height: 65px;
+  padding-inline: .45rem;
+}
+
+.fl-activity-history .fl-row-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: .55rem;
+}
+
+.fl-activity-history .fl-row-icon[data-icon="split"],
+.fl-activity-history .fl-row-icon[data-icon="check"] {
+  color: var(--notice);
+  background: var(--active);
+}
+
+.fl-entry-result {
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: .2rem;
+}
+
+.fl-entry-result .fl-row-value {
+  font-variant-numeric: tabular-nums lining-nums;
+  letter-spacing: -.015em;
+  white-space: nowrap;
+}
+
+.fl-entry-result[data-direction="incoming"] .fl-row-value {
+  color: var(--notice);
+}
+
+.fl-record-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: .23rem .49rem;
+  border-radius: .3rem;
+  background: var(--soft);
+  color: var(--ink);
+  letter-spacing: 0;
+  text-align: center;
+  font-size: .73rem;
+  font-weight: 670;
+  line-height: 1.3;
+}
+
+.fl-record-status[data-status="completed"] {
+  color: var(--notice);
+}
+
+.fl-record-status[data-status="failed"] {
+  color: var(--error);
+  background: var(--surface);
+  box-shadow: inset 0 0 0 1px var(--rule);
+}
+
+.fl-record-empty {
+  display: grid;
+  justify-items: start;
+  gap: .65rem;
+  padding: clamp(1rem, 3vw, 2rem);
+  border: 1px dashed var(--rule);
+  border-radius: .4rem;
+  background: var(--surface);
+}
+
+.fl-shell .fl-record-empty > h2 {
+  font-size: 1.15rem;
+}
+
+.fl-record-empty > p {
+  color: var(--muted);
+}
+
+.fl-receipt-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 36rem);
+  align-items: start;
+  gap: clamp(1rem, 3vw, 2.5rem);
+}
+
+.fl-receipt-layout:has(.fl-receipt-shares) {
+  grid-template-columns: minmax(0, 1.72fr) minmax(14rem, 1fr);
+  max-width: 66rem;
+}
+
+.fl-paper-receipt {
+  --receipt-gutter: clamp(1rem, 4vw, 2rem);
+  position: relative;
+  min-width: 0;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-bottom-style: dashed;
+  border-radius: .25rem;
+  max-width: 37rem;
+}
+
+.fl-paper-receipt::before {
+  position: absolute;
+  z-index: 1;
+  right: -1px;
+  top: -1px;
+  width: 2.25rem;
+  aspect-ratio: 1;
+  background: var(--active, var(--soft));
+  clip-path: polygon(0 0, 100% 0, 100% 100%);
+  content: "";
+  pointer-events: none;
+}
+
+.fl-receipt-masthead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .65rem;
+  padding: 1.1rem var(--receipt-gutter);
+  padding-right: max(2.4rem, var(--receipt-gutter));
+  border-bottom: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: .85rem;
+  font-weight: 650;
+}
+
+.fl-receipt-state {
+  display: inline-flex;
+  align-items: center;
+  gap: .3rem;
+  margin-left: auto;
+  padding: .25rem .5rem;
+  border: 1px dashed currentColor;
+  border-radius: .35rem;
+  color: var(--notice);
+}
+
+.fl-receipt-state .fl-record-status {
+  padding: 0;
+  background: transparent;
+}
+
+.fl-receipt-mark {
+  display: inline-flex;
+  width: 1.7rem;
+}
+
+.fl-receipt-mark svg {
+  width: 100%;
+}
+
+.fl-receipt-total {
+  padding: clamp(1.35rem, 4vw, 2.1rem) var(--receipt-gutter);
+  background: var(--bg);
+}
+
+.fl-shell .fl-receipt-total h2,
+.fl-shell .fl-receipt-shares h2 {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-weight: 400;
+  color: var(--ink);
+  font-size: clamp(1.9rem, 4vw, 2.65rem);
+  letter-spacing: -.025em;
+}
+
+.fl-shell .fl-receipt-total h2 + p {
+  margin-top: .9rem;
+  color: var(--muted);
+  font-size: .86rem;
+}
+
+.fl-shell .fl-receipt-total .fl-detail-amount {
+  margin-top: .16rem;
+  font-size: clamp(2.08rem, 5vw, 3.85rem);
+  line-height: 1.06;
+  font-variant-numeric: tabular-nums lining-nums;
+  font-weight: 665;
+  letter-spacing: -.045em;
+}
+
+.fl-receipt-facts {
+  padding: .5rem var(--receipt-gutter) 1rem;
+  border-top: 1px solid var(--rule);
+}
+
+.fl-receipt-facts .fl-pair {
+  display: grid;
+  grid-template-columns: minmax(6.4rem, 1fr) minmax(0, 1.55fr);
+  gap: .65rem;
+  padding-block: .65rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.fl-receipt-facts .fl-pair:last-child {
+  border-bottom: 0;
+}
+
+.fl-receipt-facts .fl-pair dd {
+  min-width: 0;
+  margin: 0;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  text-align: left;
+}
+
+.fl-receipt-footer {
+  border-top: 1px dashed var(--rule);
+  padding: 1.1rem var(--receipt-gutter) 1.2rem;
+}
+
+.fl-receipt-footer > p,
+.fl-receipt-shares > p {
+  color: var(--muted);
+  font-size: .875rem;
+  max-width: 35ch;
+}
+
+.fl-receipt-share-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 2.4rem;
+  height: 2.4rem;
+  background: var(--soft);
+  border-radius: .55rem;
+}
+
+.fl-receipt-shares {
+  min-width: 0;
+  padding: 1.15rem 1.15rem .75rem;
+  border: 1px solid var(--rule);
+  border-top: 3px solid var(--notice);
+  background: var(--surface);
+  border-radius: .25rem;
+}
+
+.fl-receipt-shares h2 {
+  margin-block: .6rem .28rem;
+}
+
+.fl-receipt-shares .fl-pair {
+  gap: .8rem;
+}
+
+.fl-receipt-shares .fl-pair dd {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.fl-record-source {
+  display: inline-flex;
+  gap: .5rem;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 650;
+}
+
+.fl-shell .fl-receipt-shares .fl-record-source {
+  color: var(--notice);
+  margin-block: .25rem;
+  text-decoration: underline;
+  text-decoration-color: var(--rule);
+  text-underline-offset: .26em;
+}
+
+@media (max-width: 920px) {
+  .fl-receipt-layout:has(.fl-receipt-shares) {
+    grid-template-columns: minmax(0, 36rem);
+  }
+}
+
+@media (max-width: 760px) {
+  .fl-shell .fl-record-toolbar .fl-filter-toggle {
+    display: inline-flex;
+    gap: .45rem;
+    padding-inline: .65rem;
+    flex: none;
+  }
+
+  .fl-filter-toggle[aria-expanded="true"] { border-color: var(--notice); }
+
+  .fl-filter-fields[data-open="false"] { display: none; }
+  .fl-activity-history .fl-list-row { padding-inline: .23rem; }
+}
+
+@media (max-width: 360px) {
+  .fl-activity-history .fl-list-row { gap: .38rem; }
+  .fl-activity-history .fl-row-icon { width: 32px; height: 32px; }
+  .fl-shell .fl-record-toolbar .fl-filter-toggle { gap: .3rem; }
+  .fl-receipt-state { margin-left: 0; }
+}
+.fl-record-pages {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  padding-block:16px;
+}
+.fl-record-pages [aria-disabled="true"] {opacity:.65;cursor:default}

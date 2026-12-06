@@ -1,0 +1,47 @@
+.fl-install-workspace {
+  display: grid;
+  grid-template-columns: minmax(0, .86fr) minmax(0, 1.14fr);
+  align-items: start;
+  gap: clamp(22px, 5vw, 60px);
+}
+.fl-install-ticket {
+  overflow-wrap: anywhere;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+.fl-install-state {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: 12px;
+  padding: clamp(14px, 2.7vw, 24px);
+  border-radius: calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0 0;
+  border-bottom: 1px dashed var(--forest-muted);
+  background: var(--forest);
+  color: var(--forest-ink);
+}
+.fl-install-state > svg { margin-top: 3px; color: var(--lime); }
+.fl-install-state p { margin-top: 5px; color: var(--forest-muted); }
+.fl-install-local { padding: clamp(14px, 2.7vw, 24px); }
+.fl-install-local p { margin-top: 7px; color: var(--muted); font-size: .91rem; }
+.fl-install-instructions section {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: 13px;
+  padding-block: 13px 18px;
+  border-top: 1px solid var(--rule);
+}
+.fl-install-instructions svg { color: var(--notice); margin-top: 3px; }
+.fl-install-instructions ol {
+  display: grid;
+  gap: 8px;
+  margin-top: 10px;
+  padding-inline-start: 1.25rem;
+  font-size: .93rem;
+}
+.fl-install-instructions li::marker { color: var(--notice); font-weight: 650; }
+@media (max-width: 740px) {
+  .fl-install-workspace { grid-template-columns: minmax(0, 1fr); }
+}

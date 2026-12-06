@@ -1,0 +1,261 @@
+/* Paper Ledger composition for the wallet, settings and shared shell. */
+.fl-shell .fl-heading-detail h1 {
+  font-size: clamp(32px, 4vw, 48px);
+}
+.fl-shell .fl-heading h1 {
+  overflow-wrap: anywhere;
+}
+.fl-shell .fl-heading-detail {
+  margin-bottom: 18px;
+}
+.fl-profile > span:nth-child(2) {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.fl-avatar {
+  flex: none;
+}
+.fl-wallet-workspace,
+.fl-wallet-lower {
+  display: grid;
+  grid-template-columns: minmax(0, 1.28fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(18px, 3.1vw, 44px);
+}
+.fl-wallet-panel {
+  padding: 17px clamp(17px, 3vw, 29px) 22px;
+  border-radius: 12px;
+}
+.fl-wallet-top {
+  justify-content: space-between;
+}
+.fl-wallet-top h2 {
+  gap: 9px;
+}
+.fl-balance {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.fl-wallet-panel .fl-balance-breakdown {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, max-content));
+  max-width: none;
+  gap: 10px clamp(12px, 4vw, 42px);
+  border-top-style: dashed;
+  padding-top: 12px;
+}
+.fl-balance-breakdown dd {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.fl-wallet-panel .fds-paper-art {
+  right: 2%;
+  bottom: 3%;
+  width: 32%;
+  max-height: 88%;
+}
+.fl-quick-actions {
+  gap: 0;
+  border-block: 1px solid var(--rule);
+  margin-top: 14px;
+  padding-block: 6px;
+}
+.fl-quick-actions :is(a, button) {
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  min-height: 68px;
+  gap: 5px;
+}
+.fl-quick-actions :is(a, button) span {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+}
+.fl-share-paper {
+  border-radius: 12px 12px 3px 3px;
+  background: var(--paper);
+  padding: 16px clamp(14px, 2vw, 24px) 10px;
+}
+.fl-share-icon,
+.fl-wallet-context-icon {
+  width: 39px;
+  height: 39px;
+  display: inline-grid;
+  place-items: center;
+  background: var(--soft);
+  color: var(--ink);
+  border-radius: 8px;
+}
+.fl-share-paper .fl-share-figures {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  padding: 7px 0 0;
+}
+.fl-share-figures .fl-pair:nth-child(-n+2) {
+  display: grid;
+  gap: 3px;
+  align-content: start;
+  margin: 1px 0 7px;
+  padding: 9px 0 10px;
+  border-bottom: 1px solid var(--rule);
+}
+.fl-share-figures .fl-pair:nth-child(2) {
+  border-left: 1px solid var(--rule);
+  padding-left: 13px;
+}
+.fl-share-figures .fl-pair:nth-child(-n+2) :is(dt, dd) {
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.fl-share-figures .fl-pair:nth-child(-n+2) dd {
+  font-size: clamp(20px, 2.45vw, 33px);
+  line-height: 1.16;
+  letter-spacing: -.034em;
+}
+.fl-share-figures .fl-pair:nth-child(n+3) {
+  grid-column: 1 / -1;
+  padding-block: 4px;
+  border: 0;
+  margin: 0;
+}
+.fl-share-figures .fl-pair :is(dt, dd) {
+  min-width: 0;
+}
+.fl-share-figures .fl-pair dt {
+  font-size: 13px;
+}
+.fl-share-figures .fl-pair:nth-child(2) dd,
+.fl-share-figures .fl-pair:nth-child(5) dd {
+  color: var(--notice);
+}
+.fl-share-paper .fl-actions {
+  column-gap: 20px;
+  row-gap: 0;
+  margin-top: 5px;
+}
+.fl-wallet-lower {
+  margin-top: clamp(24px, 4vw, 43px);
+}
+.fl-wallet-lower .fl-activity-section {
+  min-width: 0;
+  margin-top: 0;
+}
+.fl-wallet-context h2 {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+  font: 400 clamp(26px, 3vw, 35px)/1.02 var(--display);
+}
+.fl-wallet-context a {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  border-top: 1px solid var(--rule);
+  padding: 13px 3px;
+}
+.fl-wallet-context a:last-child {
+  border-bottom: 1px solid var(--rule);
+}
+.fl-wallet-context a:hover {
+  background: var(--hover);
+}
+.fl-wallet-context strong,
+.fl-wallet-context small {
+  display: block;
+  overflow-wrap: anywhere;
+}
+.fl-wallet-context small {
+  color: var(--muted);
+  font-size: 13px;
+}
+.fl-home-goal-track {
+  display: block;
+  height: 5px;
+  border-radius: 10px;
+  background: var(--soft);
+  overflow: hidden;
+  max-width: 240px;
+  margin-top: 8px;
+}
+.fl-home-goal-track > span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--notice);
+}
+.fl-pref-section + .fl-pref-section {
+  margin-top: 12px;
+  border-top: 1px solid var(--rule);
+  padding-top: 12px;
+}
+.fl-shell .fl-pref-section h3 {
+  color: var(--muted);
+  padding: 0 10px;
+  font: 650 12px/1.5 var(--body);
+}
+.fl-pref-links {
+  gap: 0;
+}
+.fl-pref-links :is(button, a) {
+  padding: 7px 10px;
+  color: var(--ink);
+}
+.fl-pref-links .fl-avatar {
+  width: 24px;
+  height: 24px;
+}
+.fl-pref-links .fl-reset-link {
+  color: var(--error);
+}
+.fl-dialog .fl-pref-section .fl-note {
+  margin: 0 10px 4px;
+  font-size: 13px;
+}
+.fl-theme-options label {
+  padding-inline: 10px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+}
+.fl-theme-options label:has(input:checked) {
+  background: var(--active);
+  border-color: var(--rule);
+}
+.fl-shell .fl-loading {
+  border-top: 1px solid var(--rule);
+}
+@media (max-width: 800px) {
+  .fl-shell .fl-heading-detail h1 { font-size: 34px; }
+  .fl-wallet-context h2 { margin-bottom: 4px; }
+}
+@media (max-width: 620px) {
+  .fl-wallet-workspace,
+  .fl-wallet-lower { grid-template-columns: minmax(0, 1fr); }
+  .fl-share-figures .fl-pair:nth-child(-n+2) dd { font-size: 25px; }
+  .fl-wallet-panel .fds-paper-art { width: 33%; }
+}
+@media (max-width: 350px) {
+  .fl-share-paper .fl-actions { column-gap: 10px; }
+  .fl-share-paper .fl-actions .fl-paper-link { font-size: 13px; }
+  .fl-wallet-panel .fds-paper-art { opacity: .62; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .fl-dialog[open] { animation: fl-sheet-enter 160ms ease-out both; }
+  .fl-dialog[open]::backdrop { animation: fl-backdrop-enter 150ms ease-out both; }
+  .fl-shell :is(.fl-action, .fl-quick-actions button, .fl-quick-actions a) {
+    transition: background-color 120ms ease, filter 120ms ease, transform 120ms ease;
+  }
+  .fl-shell :is(.fl-action, .fl-quick-actions button, .fl-quick-actions a):active:not(:disabled) {
+    transform: translateY(1px);
+  }
+}
+@keyframes fl-sheet-enter {
+  from { opacity: .65; transform: translateY(9px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fl-backdrop-enter {
+  from { opacity: .55; }
+  to { opacity: 1; }
+}
